@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Diagnostic | Reclaim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fpd.css">
+  <script src="fpd.js" defer></script>
+</head>
+<body class="quiz-page">
+  <header class="site-header">
+    <a class="brand" href="fpd.html">RECLAIM<span>.</span></a>
+    <a class="nav-back" href="fpd.html">← Back to home</a>
+  </header>
+
+  <main class="quiz-shell">
+    <div class="quiz-heading">
+      <p class="eyebrow">FOCUS PROFILE DIAGNOSTIC</p>
+      <h1>Let's understand <span class="accent-text">your focus.</span></h1>
+      <p>Choose the answer that best describes what you typically do—not what you wish you did. There are no right or wrong answers.</p>
+      <div class="progress-meta"><span id="progress-label">Question 1 of 12</span><span id="progress-percent">8% complete</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+    </div>
+
+    <form id="focus-quiz-form" class="quiz-form">
+      <fieldset class="question-card" id="question-1">
+        <legend class="question-title">1. When you sit down to work or study, what most often happens?</legend>
+        <label class="answer-option"><input type="radio" name="q1" value="scroller" required><span>I check my phone or social media before I properly begin.</span></label>
+        <label class="answer-option"><input type="radio" name="q1" value="avoider"><span>I put off starting, especially if the task feels difficult.</span></label>
+        <label class="answer-option"><input type="radio" name="q1" value="overthinker"><span>I spend too long planning how I should approach it.</span></label>
+        <label class="answer-option"><input type="radio" name="q1" value="task-switcher"><span>I open several tabs or begin multiple things at once.</span></label>
+        <label class="answer-option"><input type="radio" name="q1" value="inconsistent-worker"><span>I start, but struggle to maintain a steady routine.</span></label>
+      </fieldset>
+
+      
+
+      <!---- <form id="focus-quiz-form" class= "quiz-form">
+        <fieldset class="question-card" id="question-1">
+          <legend class="question-title">1. When you sit down to work or study, what most often happens?</legend>
+          <label class="answer-option"><input type="radio" name="q1" value="scroller" required<span>i check my phone now</span></label> 
+          !----> 
+    
+
+      <fieldset class="question-card" id="question-2">
+        <legend class="question-title">2. What most commonly breaks your concentration?</legend>
+        <label class="answer-option"><input type="radio" name="q2" value="scroller" required><span>Notifications, messages or the urge to check an app.</span></label>
+        <label class="answer-option"><input type="radio" name="q2" value="avoider"><span>Feeling overwhelmed by what the task demands.</span></label>
+        <label class="answer-option"><input type="radio" name="q2" value="overthinker"><span>My own thoughts, doubts and second-guessing.</span></label>
+        <label class="answer-option"><input type="radio" name="q2" value="task-switcher"><span>Other tasks, ideas or interruptions competing for attention.</span></label>
+        <label class="answer-option"><input type="radio" name="q2" value="inconsistent-worker"><span>My energy or motivation dropping after a short time.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-3">
+        <legend class="question-title">3. You intend to check your phone for one minute. What usually happens?</legend>
+        <label class="answer-option"><input type="radio" name="q3" value="scroller" required><span>One minute becomes a long scrolling session.</span></label>
+        <label class="answer-option"><input type="radio" name="q3" value="avoider"><span>I use it to delay returning to something demanding.</span></label>
+        <label class="answer-option"><input type="radio" name="q3" value="overthinker"><span>I check something, then get caught deciding what to do next.</span></label>
+        <label class="answer-option"><input type="radio" name="q3" value="task-switcher"><span>I move between messages, apps and unrelated tasks.</span></label>
+        <label class="answer-option"><input type="radio" name="q3" value="inconsistent-worker"><span>It often derails the routine I was trying to follow.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-4">
+        <legend class="question-title">4. When a task feels challenging, your first reaction is usually to…</legend>
+        <label class="answer-option"><input type="radio" name="q4" value="scroller" required><span>Look for a quick distraction or something more entertaining.</span></label>
+        <label class="answer-option"><input type="radio" name="q4" value="avoider"><span>Delay it and tell myself I will return to it later.</span></label>
+        <label class="answer-option"><input type="radio" name="q4" value="overthinker"><span>Research, plan and try to find the perfect approach.</span></label>
+        <label class="answer-option"><input type="radio" name="q4" value="task-switcher"><span>Switch to another task that feels easier or more urgent.</span></label>
+        <label class="answer-option"><input type="radio" name="q4" value="inconsistent-worker"><span>Try briefly, then struggle to keep going.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-5">
+        <legend class="question-title">5. How often do you finish what you planned for the day?</legend>
+        <label class="answer-option"><input type="radio" name="q5" value="scroller" required><span>Less often than I intend because I lose time online.</span></label>
+        <label class="answer-option"><input type="radio" name="q5" value="avoider"><span>I leave important tasks until the pressure becomes urgent.</span></label>
+        <label class="answer-option"><input type="radio" name="q5" value="overthinker"><span>I spend too much time preparing and not enough executing.</span></label>
+        <label class="answer-option"><input type="radio" name="q5" value="task-switcher"><span>I do many small things but leave key tasks unfinished.</span></label>
+        <label class="answer-option"><input type="radio" name="q5" value="inconsistent-worker"><span>My output varies greatly from day to day.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-6">
+        <legend class="question-title">6. Which statement sounds most familiar?</legend>
+        <label class="answer-option"><input type="radio" name="q6" value="scroller" required><span>“I'll just check one more thing.”</span></label>
+        <label class="answer-option"><input type="radio" name="q6" value="avoider"><span>“I'll do it when I feel ready.”</span></label>
+        <label class="answer-option"><input type="radio" name="q6" value="overthinker"><span>“I need to figure this out properly first.”</span></label>
+        <label class="answer-option"><input type="radio" name="q6" value="task-switcher"><span>“Let me quickly handle this other thing too.”</span></label>
+        <label class="answer-option"><input type="radio" name="q6" value="inconsistent-worker"><span>“I'll get back on track tomorrow.”</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-7">
+        <legend class="question-title">7. What happens when you try to build a new productive habit?</legend>
+        <label class="answer-option"><input type="radio" name="q7" value="scroller" required><span>Digital distractions pull me away from it.</span></label>
+        <label class="answer-option"><input type="radio" name="q7" value="avoider"><span>I keep postponing the habit until I eventually skip it.</span></label>
+        <label class="answer-option"><input type="radio" name="q7" value="overthinker"><span>I keep adjusting the plan instead of sticking with it.</span></label>
+        <label class="answer-option"><input type="radio" name="q7" value="task-switcher"><span>I add too many habits or priorities at the same time.</span></label>
+        <label class="answer-option"><input type="radio" name="q7" value="inconsistent-worker"><span>I begin strongly but struggle to sustain it.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-8">
+        <legend class="question-title">8. At the end of a work session, what are you most likely to feel?</legend>
+        <label class="answer-option"><input type="radio" name="q8" value="scroller" required><span>Surprised by how much time disappeared into my phone.</span></label>
+        <label class="answer-option"><input type="radio" name="q8" value="avoider"><span>Frustrated that I avoided the task I needed to do.</span></label>
+        <label class="answer-option"><input type="radio" name="q8" value="overthinker"><span>Mentally tired, with plenty of thinking but little progress.</span></label>
+        <label class="answer-option"><input type="radio" name="q8" value="task-switcher"><span>Busy, but unsure what I actually completed.</span></label>
+        <label class="answer-option"><input type="radio" name="q8" value="inconsistent-worker"><span>Disappointed that I could not maintain my effort.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-9">
+        <legend class="question-title">9. When you have several priorities, how do you respond?</legend>
+        <label class="answer-option"><input type="radio" name="q9" value="scroller" required><span>I escape into entertainment because it all feels like too much.</span></label>
+        <label class="answer-option"><input type="radio" name="q9" value="avoider"><span>I focus on easier tasks and delay the important one.</span></label>
+        <label class="answer-option"><input type="radio" name="q9" value="overthinker"><span>I struggle to decide which one deserves attention first.</span></label>
+        <label class="answer-option"><input type="radio" name="q9" value="task-switcher"><span>I try to make progress on all of them at once.</span></label>
+        <label class="answer-option"><input type="radio" name="q9" value="inconsistent-worker"><span>I start with energy but find it hard to keep momentum.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-10">
+        <legend class="question-title">10. What is your biggest obstacle to starting on time?</legend>
+        <label class="answer-option"><input type="radio" name="q10" value="scroller" required><span>Getting pulled into my phone before I begin.</span></label>
+        <label class="answer-option"><input type="radio" name="q10" value="avoider"><span>Discomfort, fear of failure or not wanting to begin.</span></label>
+        <label class="answer-option"><input type="radio" name="q10" value="overthinker"><span>Feeling that I need a clearer or better plan.</span></label>
+        <label class="answer-option"><input type="radio" name="q10" value="task-switcher"><span>Too many competing demands and no clear priority.</span></label>
+        <label class="answer-option"><input type="radio" name="q10" value="inconsistent-worker"><span>Not having a dependable routine or starting cue.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-11">
+        <legend class="question-title">11. After missing a planned work session, what do you usually do?</legend>
+        <label class="answer-option"><input type="radio" name="q11" value="scroller" required><span>I drift into more screen time instead of restarting.</span></label>
+        <label class="answer-option"><input type="radio" name="q11" value="avoider"><span>I avoid thinking about the task and put it off again.</span></label>
+        <label class="answer-option"><input type="radio" name="q11" value="overthinker"><span>I analyse what went wrong and redesign the whole plan.</span></label>
+        <label class="answer-option"><input type="radio" name="q11" value="task-switcher"><span>I jump to other tasks to compensate for lost time.</span></label>
+        <label class="answer-option"><input type="radio" name="q11" value="inconsistent-worker"><span>I struggle to resume the routine once it is interrupted.</span></label>
+      </fieldset>
+
+      <fieldset class="question-card" id="question-12">
+        <legend class="question-title">12. Which change would make the biggest difference to your productivity?</legend>
+        <label class="answer-option"><input type="radio" name="q12" value="scroller" required><span>Having better control over my phone and digital environment.</span></label>
+        <label class="answer-option"><input type="radio" name="q12" value="avoider"><span>Learning to start difficult tasks without waiting for motivation.</span></label>
+        <label class="answer-option"><input type="radio" name="q12" value="overthinker"><span>Taking action without needing everything to be perfect.</span></label>
+        <label class="answer-option"><input type="radio" name="q12" value="task-switcher"><span>Protecting my attention and focusing on one task at a time.</span></label>
+        <label class="answer-option"><input type="radio" name="q12" value="inconsistent-worker"><span>Building a realistic routine I can maintain consistently.</span></label>
+      </fieldset>
+
+      <div class="quiz-actions">
+        <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+        <button class="button button-primary" type="submit">Reveal my focus profile <span aria-hidden="true">→</span></button>
+        <a class="text-link" href="fpd.html">Exit diagnostic</a>
+      </div>
+    </form>
+  </main>
+  <footer class="site-footer"><span>RECLAIM<span class="accent-text">.</span></span><span>Your attention is worth protecting.</span></footer>
+</body>
+</html>
