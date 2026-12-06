@@ -1,5 +1,3 @@
-# focus-profile-diagnostic
-Focus Profile Diagnostic is an interactive, 12-question self-assessment tool designed to help users identify their dominant distraction and productivity patterns.
 # Focus Profile Diagnostic
 
 An interactive self-assessment tool that helps users understand their focus habits, identify their dominant distraction patterns, and discover practical ways to improve their productivity.
