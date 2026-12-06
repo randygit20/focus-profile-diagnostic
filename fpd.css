@@ -1,3 +1,4 @@
+
 /* Reclaim Focus Profile Diagnostic — shared stylesheet */
 :root {
   --background: #030f1a;
@@ -80,7 +81,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .eyebrow { color: #c2a5e5; font-size: .72rem; font-weight: 700; letter-spacing: .16em; }
 .eyebrow-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--purple-bright); }
 h1, h2, h3, p { margin-top: 0; }
-h1, h2, h3 { font-family: var(--Bricolage Grotesque); line-height: 1.08; }
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.08;
+}
 .hero h1 { max-width: 650px; margin: 20px 0; font-size: clamp(3.3rem, 6.5vw, 5.6rem); letter-spacing: -.055em; }
 .hero-description { max-width: 590px; margin-bottom: 30px; color: var(--muted); font-size: 1.04rem; line-height: 1.8; }
 .hero-facts { display: flex; gap: 40px; margin-top: 48px; }
